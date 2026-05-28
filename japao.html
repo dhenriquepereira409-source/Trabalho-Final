@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapa Politico</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Mapa do Japão</h1>
+
+    <img src="img/mapa-japao.svg" alt="Mapa do Japão" usemap="#japao">
+
+    <map name="japao">
+        <area shape="poly"
+        coords="384,265,384,281,375,292,379,297,386,292,390,329,418,336,426,331,416,310,421,266,419,257,413,258,409,262,385,264"
+        href="#"
+        alt="Akita"
+        id="abrirModal">
+
+        <area shape="poly"
+        coords="421,267,418,272,418,299,415,312,425,330,447,339,455,337,456,327,464,318,467,294,463,279,445,255,420,268"
+        href="#"
+        alt="Iwate"
+        id="abrirModal2">
+
+        <area shape="poly"
+        coords="392,391,388,397,388,404,384,409,375,413,375,424,380,429,382,435,388,436,397,431,404,422,410,422,427,436,430,435,434,429,438,430,443,432,448,423,449,407,445,393,440,381,432,383,423,380,414,383,411,390,391,391"
+        href="#"
+        alt="Fukushima"
+        id="abrirModal3">
+   
+        <area shape="poly"
+        coords="153,550,155,555,156,559,165,578,173,577,176,575,180,577,187,575,187,573,200,563,194,552,195,545,202,538,190,539,185,534,183,534,177,538,167,539,158,547"
+        href="#"
+        alt="Okayama"
+        id="abrirModal4">
+    </map>
+
+<dialog id="minhaModal">
+    <h2>Akita</h2>
+
+    <table border="1" cellpadding="8">
+        <tr>
+            <th>Clima</th>
+            <td>Temperado frio, invernos rigorosos com neve intensa</td>
+        </tr>
+        <tr>
+            <th>População</th>
+            <td>Aproximadamente 920 mil habitantes</td>
+        </tr>
+        <tr>
+            <th>Altitude</th>
+            <td>Média de 100–500 m acima do nível do mar</td>
+        </tr>
+        <tr>
+            <th>Vegetação</th>
+            <td>Florestas temperadas, montanhas e áreas agrícolas</td>
+        </tr>
+    </table>
+
+    <p>Província localizada ao norte da ilha de Honshu.</p>
+
+    <button class="bt-fechar" id="fecharModal">fechar</button>
+</dialog>
+
+
+<dialog id="minhaModal2">
+    <h2>Iwate</h2>
+
+    <table border="1" cellpadding="8">
+        <tr>
+            <th>Clima</th>
+            <td>Temperado frio, com invernos longos</td>
+        </tr>
+        <tr>
+            <th>População</th>
+            <td>Aproximadamente 1,2 milhão de habitantes</td>
+        </tr>
+        <tr>
+            <th>Altitude</th>
+            <td>Média de 100–700 m</td>
+        </tr>
+        <tr>
+            <th>Vegetação</th>
+            <td>Florestas densas, montanhas e áreas rurais</td>
+        </tr>
+    </table>
+
+    <p>Uma das maiores províncias do Japão em extensão territorial.</p>
+
+    <button class="bt-fechar2" id="fecharModal2">fechar</button>
+</dialog>
+
+
+<dialog id="minhaModal3">
+    <h2>Fukushima</h2>
+
+    <table border="1" cellpadding="8">
+        <tr>
+            <th>Clima</th>
+            <td>Temperado, com verões quentes e invernos frios</td>
+        </tr>
+        <tr>
+            <th>População</th>
+            <td>Aproximadamente 1,8 milhão de habitantes</td>
+        </tr>
+        <tr>
+            <th>Altitude</th>
+            <td>Média de 100–800 m</td>
+        </tr>
+        <tr>
+            <th>Vegetação</th>
+            <td>Florestas, arrozais e vegetação montanhosa</td>
+        </tr>
+    </table>
+
+    <p>Província conhecida por áreas agrícolas e montanhas.</p>
+
+    <button class="bt-fechar3" id="fecharModal3">fechar</button>
+</dialog>
+
+
+<dialog id="minhaModal4">
+    <h2>Okayama</h2>
+
+    <table border="1" cellpadding="8">
+        <tr>
+            <th>Clima</th>
+            <td>Temperado mediterrâneo, clima relativamente seco</td>
+        </tr>
+        <tr>
+            <th>População</th>
+            <td>Aproximadamente 1,9 milhão de habitantes</td>
+        </tr>
+        <tr>
+            <th>Altitude</th>
+            <td>Média de 50–400 m</td>
+        </tr>
+        <tr>
+            <th>Vegetação</th>
+            <td>Florestas, pomares e áreas agrícolas</td>
+        </tr>
+    </table>
+
+    <p>Província conhecida como a "terra do sol" devido ao clima mais estável.</p>
+
+    <button class="bt-fechar4" id="fecharModal4">fechar</button>
+</dialog>
+
+    <script>
+        const modal = document.getElementById('minhaModal');
+        const abrir = document.getElementById('abrirModal');
+        const fechar = document.getElementById('fecharModal');
+
+        abrir.addEventListener('click', function(event){
+            event.preventDefault();
+            modal.showModal();
+        });
+        fechar.addEventListener('click', function(){
+            modal.close();
+        })
+
+        modal.addEventListener('click', function(event){
+            const clk = modal.getBoundingClientRect();
+            if(
+                event.clientX < clk.left ||
+                event.clientX < clk.right ||
+                event.clientY < clk.top ||
+                event.clientY < clk.bottom
+            ){
+                modal.close()
+            }
+        });
+    </script>
+
+    <script>
+        const modal2 = document.getElementById('minhaModal2');
+        const abrir2 = document.getElementById('abrirModal2');
+        const fechar2 = document.getElementById('fecharModal2');
+
+        abrir2.addEventListener('click', function(event){
+            event.preventDefault();
+            modal2.showModal();
+        });
+        fechar2.addEventListener('click', function(){
+            modal2.close();
+        })
+
+        modal2.addEventListener('click', function(event){
+            const clk = modal2.getBoundingClientRect();
+            if(
+                event.clientX < clk.left ||
+                event.clientX < clk.right ||
+                event.clientY < clk.top ||
+                event.clientY < clk.bottom
+            ){
+                modal2.close()
+            }
+        });
+    </script>
+
+    <script>
+        const modal3 = document.getElementById('minhaModal3');
+        const abrir3 = document.getElementById('abrirModal3');
+        const fechar3 = document.getElementById('fecharModal3');
+
+        abrir3.addEventListener('click', function(event){
+            event.preventDefault();
+            modal3.showModal();
+        });
+        fechar3.addEventListener('click', function(){
+            modal3.close();
+        })
+
+        modal3.addEventListener('click', function(event){
+            const clk = modal3.getBoundingClientRect();
+            if(
+                event.clientX < clk.left ||
+                event.clientX < clk.right ||
+                event.clientY < clk.top ||
+                event.clientY < clk.bottom
+            ){
+                modal3.close()
+            }
+        });
+    </script>
+
+    <script>
+        const modal4 = document.getElementById('minhaModal4');
+        const abrir4 = document.getElementById('abrirModal4');
+        const fechar4 = document.getElementById('fecharModal4');
+
+        abrir4.addEventListener('click', function(event){
+            event.preventDefault();
+            modal4.showModal();
+        });
+        fechar4.addEventListener('click', function(){
+            modal4.close();
+        })
+
+        modal4.addEventListener('click', function(event){
+            const clk = modal4.getBoundingClientRect();
+            if(
+                event.clientX < clk.left ||
+                event.clientX < clk.right ||
+                event.clientY < clk.top ||
+                event.clientY < clk.bottom
+            ){
+                modal4.close()
+            }
+        });
+    </script>
+
+</body>
+</html>

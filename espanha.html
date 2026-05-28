@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapa Politico</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Mapa da Espanha</h1>
+
+    <img src="img/mapa-espanha.svg" alt="Mapa da Espanha" usemap="#espanha">
+
+    <map name="espanha">
+        <area shape="poly"
+        coords="113,127,91,137,79,134,74,131,56,135,49,127,57,121,57,117,51,117,51,110,40,116,28,117,16,128,16,111,31,101,15,103,30,92,19,92,19,87,25,75,22,75,12,83,8,80,19,65,7,68,7,54,2,56,2,47,8,38,16,37,19,34,18,32,25,29,33,33,37,30,41,31,45,28,52,28,54,23,51,21,51,14,57,14,66,5,69,6,74,2,76,6,84,3,89,7,93,5,100,11,105,19,118,18,113,28,108,27,109,32,110,31,116,42,118,44,119,47,123,45,125,47,121,52,119,52,118,57,122,58,123,69,120,76,114,79,112,90,116,90,122,92,124,97,128,101,123,111,118,112,112,120,114,122"
+        href="#"
+        alt="Galacia"
+        id="abrirModal">
+
+        <area shape="poly"
+        coords="123,63,144,64,148,55,154,59,167,55,168,59,176,63,178,62,180,57,191,59,212,53,212,49,217,48,220,45,223,50,229,49,231,44,240,41,241,34,221,30,206,28,201,23,182,22,174,15,168,20,162,20,155,19,116,19,112,27,108,27,108,30,110,32,110,36,113,36,113,40,117,45,119,48,122,49,123,46,125,49,116,53,117,58,121,59"
+        href="#"
+        alt="Asturias"
+        id="abrirModal2">
+
+        <area shape="poly"
+        coords="76,282,78,287,88,297,88,307,91,309,91,315,96,318,97,323,101,322,105,327,101,337,88,348,88,354,88,357,84,362,85,368,95,386,104,383,113,387,110,389,123,393,123,396,130,399,130,395,133,395,135,399,144,403,149,400,158,399,162,388,170,388,169,394,171,395,175,391,178,391,181,384,178,370,199,356,200,351,211,350,214,341,218,340,217,336,213,335,212,329,217,330,219,329,216,327,220,321,228,322,223,311,226,310,227,304,226,302,215,308,199,292,202,287,201,279,199,279,197,282,194,279,196,273,194,271,190,272,193,255,192,246,189,247,183,250,176,244,170,244,170,238,164,242,155,238,148,229,129,239,129,242,114,244,108,244,105,246,105,253,108,254,112,261,107,274,105,285,91,283,83,284"
+        href="#"
+        alt="Estremadura"
+        id="abrirModal3">
+   
+        <area shape="poly"
+        coords="286,186,281,188,273,199,269,200,266,206,265,212,258,214,254,220,254,224,250,224,249,219,248,219,247,227,246,228,245,238,240,238,239,244,235,244,233,250,233,252,240,250,243,245,244,250,249,250,255,247,257,250,261,249,274,256,283,258,277,266,270,270,270,272,273,274,277,270,282,269,290,263,296,263,297,260,299,262,304,263,307,260,310,263,313,262,310,245,306,250,305,247,309,240,307,236,304,229,301,228,299,221,295,218,292,220,293,216,291,211,295,197,292,192,288,187"
+        href="#"
+        alt="Madrid"
+        id="abrirModal4">
+    </map>
+
+<dialog id="minhaModal">
+    <h2>Galícia</h2>
+
+    <table border="1" cellpadding="8">
+        <tr>
+            <th>Clima</th>
+            <td>Oceânico, com chuvas frequentes e temperaturas amenas</td>
+        </tr>
+        <tr>
+            <th>População</th>
+            <td>Aproximadamente 2,7 milhões de habitantes</td>
+        </tr>
+        <tr>
+            <th>Altitude</th>
+            <td>Média de 300–600 m acima do nível do mar</td>
+        </tr>
+        <tr>
+            <th>Vegetação</th>
+            <td>Florestas, pastagens e vegetação atlântica</td>
+        </tr>
+    </table>
+
+    <p>Comunidade autônoma localizada no noroeste da Espanha.</p>
+
+    <button class="bt-fechar" id="fecharModal">fechar</button>
+</dialog>
+
+
+<dialog id="minhaModal2">
+    <h2>Astúrias</h2>
+
+    <table border="1" cellpadding="8">
+        <tr>
+            <th>Clima</th>
+            <td>Oceânico, úmido e com chuvas frequentes</td>
+        </tr>
+        <tr>
+            <th>População</th>
+            <td>Aproximadamente 1 milhão de habitantes</td>
+        </tr>
+        <tr>
+            <th>Altitude</th>
+            <td>Média de 200–800 m</td>
+        </tr>
+        <tr>
+            <th>Vegetação</th>
+            <td>Florestas temperadas, campos verdes e montanhas</td>
+        </tr>
+    </table>
+
+    <p>Região famosa pela Cordilheira Cantábrica e paisagens naturais.</p>
+
+    <button class="bt-fechar2" id="fecharModal2">fechar</button>
+</dialog>
+
+
+<dialog id="minhaModal3">
+    <h2>Estremadura</h2>
+
+    <table border="1" cellpadding="8">
+        <tr>
+            <th>Clima</th>
+            <td>Mediterrâneo continental, verões muito quentes</td>
+        </tr>
+        <tr>
+            <th>População</th>
+            <td>Aproximadamente 1 milhão de habitantes</td>
+        </tr>
+        <tr>
+            <th>Altitude</th>
+            <td>Média de 300–600 m</td>
+        </tr>
+        <tr>
+            <th>Vegetação</th>
+            <td>Vegetação mediterrânea, sobreiros e campos agrícolas</td>
+        </tr>
+    </table>
+
+    <p>Comunidade autônoma conhecida por áreas rurais e patrimônio histórico.</p>
+
+    <button class="bt-fechar3" id="fecharModal3">fechar</button>
+</dialog>
+
+
+<dialog id="minhaModal4">
+    <h2>Madrid</h2>
+
+    <table border="1" cellpadding="8">
+        <tr>
+            <th>Clima</th>
+            <td>Mediterrâneo continental, verões quentes e secos</td>
+        </tr>
+        <tr>
+            <th>População</th>
+            <td>Aproximadamente 7 milhões de habitantes</td>
+        </tr>
+        <tr>
+            <th>Altitude</th>
+            <td>Média de 650 m</td>
+        </tr>
+        <tr>
+            <th>Vegetação</th>
+            <td>Campos, bosques mediterrâneos e parques urbanos</td>
+        </tr>
+    </table>
+
+    <p>Comunidade autônoma onde está localizada a capital da Espanha.</p>
+
+    <button class="bt-fechar4" id="fecharModal4">fechar</button>
+</dialog>
+
+    <script>
+        const modal = document.getElementById('minhaModal');
+        const abrir = document.getElementById('abrirModal');
+        const fechar = document.getElementById('fecharModal');
+
+        abrir.addEventListener('click', function(event){
+            event.preventDefault();
+            modal.showModal();
+        });
+        fechar.addEventListener('click', function(){
+            modal.close();
+        })
+
+        modal.addEventListener('click', function(event){
+            const clk = modal.getBoundingClientRect();
+            if(
+                event.clientX < clk.left ||
+                event.clientX < clk.right ||
+                event.clientY < clk.top ||
+                event.clientY < clk.bottom
+            ){
+                modal.close()
+            }
+        });
+    </script>
+
+    <script>
+        const modal2 = document.getElementById('minhaModal2');
+        const abrir2 = document.getElementById('abrirModal2');
+        const fechar2 = document.getElementById('fecharModal2');
+
+        abrir2.addEventListener('click', function(event){
+            event.preventDefault();
+            modal2.showModal();
+        });
+        fechar2.addEventListener('click', function(){
+            modal2.close();
+        })
+
+        modal2.addEventListener('click', function(event){
+            const clk = modal2.getBoundingClientRect();
+            if(
+                event.clientX < clk.left ||
+                event.clientX < clk.right ||
+                event.clientY < clk.top ||
+                event.clientY < clk.bottom
+            ){
+                modal2.close()
+            }
+        });
+    </script>
+
+    <script>
+        const modal3 = document.getElementById('minhaModal3');
+        const abrir3 = document.getElementById('abrirModal3');
+        const fechar3 = document.getElementById('fecharModal3');
+
+        abrir3.addEventListener('click', function(event){
+            event.preventDefault();
+            modal3.showModal();
+        });
+        fechar3.addEventListener('click', function(){
+            modal3.close();
+        })
+
+        modal3.addEventListener('click', function(event){
+            const clk = modal3.getBoundingClientRect();
+            if(
+                event.clientX < clk.left ||
+                event.clientX < clk.right ||
+                event.clientY < clk.top ||
+                event.clientY < clk.bottom
+            ){
+                modal3.close()
+            }
+        });
+    </script>
+
+    <script>
+        const modal4 = document.getElementById('minhaModal4');
+        const abrir4 = document.getElementById('abrirModal4');
+        const fechar4 = document.getElementById('fecharModal4');
+
+        abrir4.addEventListener('click', function(event){
+            event.preventDefault();
+            modal4.showModal();
+        });
+        fechar4.addEventListener('click', function(){
+            modal4.close();
+        })
+
+        modal4.addEventListener('click', function(event){
+            const clk = modal4.getBoundingClientRect();
+            if(
+                event.clientX < clk.left ||
+                event.clientX < clk.right ||
+                event.clientY < clk.top ||
+                event.clientY < clk.bottom
+            ){
+                modal4.close()
+            }
+        });
+    </script>
+
+</body>
+</html>

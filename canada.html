@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapa Politico</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Mapa do Canadá</h1>
+
+    <img src="img/mapa-canada.svg" alt="Mapa do Canadá" usemap="#canada">
+
+    <map name="canada">
+        <area shape="poly"
+        coords="20,356,44,383,112,431,173,464,173,442,157,436,151,434,149,426,155,418,150,398,144,396,155,366,156,357,153,346,148,332,154,317,159,317,164,306,155,302,164,284,150,270,172,237,165,212,155,199,20,354"
+        href="#"
+        alt="Yukon"
+        id="abrirModal">
+
+        <area shape="poly"
+        coords="209,479,157,604,199,702,195,722,201,733,257,750,313,513,209,480"
+        href="#"
+        alt="Alberta"
+        id="abrirModal2">
+
+        <area shape="poly"
+        coords="399,528,389,614,383,770,475,774,473,688,547,597,522,590,508,598,505,593,498,561,495,558,481,560,478,555,478,532,399,528"
+        href="#"
+        alt="Manitoba"
+        id="abrirModal3">
+   
+        <area shape="poly"
+        coords="314,513,257,752,384,772,389,619,399,528,314,514"
+        href="#"
+        alt="Saskatchewan"
+        id="abrirModal4">
+    </map>
+
+<dialog id="minhaModal">
+    <h2>Yukon</h2>
+
+    <table border="1" cellpadding="8">
+        <tr>
+            <th>Clima</th>
+            <td>Subártico, invernos muito frios e longos</td>
+        </tr>
+        <tr>
+            <th>População</th>
+            <td>Aproximadamente 46 mil habitantes</td>
+        </tr>
+        <tr>
+            <th>Altitude</th>
+            <td>Média de 600–1000 m acima do nível do mar</td>
+        </tr>
+        <tr>
+            <th>Vegetação</th>
+            <td>Tundra, florestas boreais e vegetação alpina</td>
+        </tr>
+    </table>
+
+    <p>Território localizado no extremo noroeste do Canadá, conhecido por montanhas e paisagens geladas.</p>
+
+    <button class="bt-fechar" id="fecharModal">fechar</button>
+</dialog>
+
+
+<dialog id="minhaModal2">
+    <h2>Alberta</h2>
+
+    <table border="1" cellpadding="8">
+        <tr>
+            <th>Clima</th>
+            <td>Continental, verões quentes e invernos frios</td>
+        </tr>
+        <tr>
+            <th>População</th>
+            <td>Aproximadamente 4,9 milhões de habitantes</td>
+        </tr>
+        <tr>
+            <th>Altitude</th>
+            <td>Média de 600–1100 m</td>
+        </tr>
+        <tr>
+            <th>Vegetação</th>
+            <td>Pradarias, florestas boreais e vegetação montanhosa</td>
+        </tr>
+    </table>
+
+    <p>Província conhecida pelas Montanhas Rochosas e pela produção de petróleo.</p>
+
+    <button class="bt-fechar2" id="fecharModal2">fechar</button>
+</dialog>
+
+
+<dialog id="minhaModal3">
+    <h2>Manitoba</h2>
+
+    <table border="1" cellpadding="8">
+        <tr>
+            <th>Clima</th>
+            <td>Continental, com invernos frios e verões moderados</td>
+        </tr>
+        <tr>
+            <th>População</th>
+            <td>Aproximadamente 1,5 milhão de habitantes</td>
+        </tr>
+        <tr>
+            <th>Altitude</th>
+            <td>Média de 200–500 m</td>
+        </tr>
+        <tr>
+            <th>Vegetação</th>
+            <td>Pradarias, florestas boreais e áreas pantanosas</td>
+        </tr>
+    </table>
+
+    <p>Província central do Canadá conhecida pelos lagos e áreas naturais.</p>
+
+    <button class="bt-fechar3" id="fecharModal3">fechar</button>
+</dialog>
+
+
+<dialog id="minhaModal4">
+    <h2>Saskatchewan</h2>
+
+    <table border="1" cellpadding="8">
+        <tr>
+            <th>Clima</th>
+            <td>Continental, seco e com grande variação de temperatura</td>
+        </tr>
+        <tr>
+            <th>População</th>
+            <td>Aproximadamente 1,2 milhão de habitantes</td>
+        </tr>
+        <tr>
+            <th>Altitude</th>
+            <td>Média de 500–700 m</td>
+        </tr>
+        <tr>
+            <th>Vegetação</th>
+            <td>Pradarias, campos e florestas boreais ao norte</td>
+        </tr>
+    </table>
+
+    <p>Província conhecida por suas vastas planícies agrícolas.</p>
+
+    <button class="bt-fechar4" id="fecharModal4">fechar</button>
+</dialog>
+
+    <script>
+        const modal = document.getElementById('minhaModal');
+        const abrir = document.getElementById('abrirModal');
+        const fechar = document.getElementById('fecharModal');
+
+        abrir.addEventListener('click', function(event){
+            event.preventDefault();
+            modal.showModal();
+        });
+        fechar.addEventListener('click', function(){
+            modal.close();
+        })
+
+        modal.addEventListener('click', function(event){
+            const clk = modal.getBoundingClientRect();
+            if(
+                event.clientX < clk.left ||
+                event.clientX < clk.right ||
+                event.clientY < clk.top ||
+                event.clientY < clk.bottom
+            ){
+                modal.close()
+            }
+        });
+    </script>
+
+    <script>
+        const modal2 = document.getElementById('minhaModal2');
+        const abrir2 = document.getElementById('abrirModal2');
+        const fechar2 = document.getElementById('fecharModal2');
+
+        abrir2.addEventListener('click', function(event){
+            event.preventDefault();
+            modal2.showModal();
+        });
+        fechar2.addEventListener('click', function(){
+            modal2.close();
+        })
+
+        modal2.addEventListener('click', function(event){
+            const clk = modal2.getBoundingClientRect();
+            if(
+                event.clientX < clk.left ||
+                event.clientX < clk.right ||
+                event.clientY < clk.top ||
+                event.clientY < clk.bottom
+            ){
+                modal2.close()
+            }
+        });
+    </script>
+
+    <script>
+        const modal3 = document.getElementById('minhaModal3');
+        const abrir3 = document.getElementById('abrirModal3');
+        const fechar3 = document.getElementById('fecharModal3');
+
+        abrir3.addEventListener('click', function(event){
+            event.preventDefault();
+            modal3.showModal();
+        });
+        fechar3.addEventListener('click', function(){
+            modal3.close();
+        })
+
+        modal3.addEventListener('click', function(event){
+            const clk = modal3.getBoundingClientRect();
+            if(
+                event.clientX < clk.left ||
+                event.clientX < clk.right ||
+                event.clientY < clk.top ||
+                event.clientY < clk.bottom
+            ){
+                modal3.close()
+            }
+        });
+    </script>
+
+    <script>
+        const modal4 = document.getElementById('minhaModal4');
+        const abrir4 = document.getElementById('abrirModal4');
+        const fechar4 = document.getElementById('fecharModal4');
+
+        abrir4.addEventListener('click', function(event){
+            event.preventDefault();
+            modal4.showModal();
+        });
+        fechar4.addEventListener('click', function(){
+            modal4.close();
+        })
+
+        modal4.addEventListener('click', function(event){
+            const clk = modal4.getBoundingClientRect();
+            if(
+                event.clientX < clk.left ||
+                event.clientX < clk.right ||
+                event.clientY < clk.top ||
+                event.clientY < clk.bottom
+            ){
+                modal4.close()
+            }
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página de Login</title>
+
+  <link rel="stylesheet" href="login.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <main class="container">
+
+    <section class="lado-esquerdo">
+      <div class="icone-area">
+        <img src="img/login.svg" alt="Ícone de login" class="icone-login">
+      </div>
+    </section>
+
+    <section class="lado-direito">
+
+      <form class="login-box" id="loginForm">
+
+        <h1>Bem Vindo!</h1>
+
+        <div class="campo">
+          <i class="fa-solid fa-user"></i>
+          <input type="text" id="usuario" placeholder="Usuário" required>
+        </div>
+
+        <div class="campo">
+          <i class="fa-solid fa-lock"></i>
+          <input type="password" id="senha" placeholder="Senha" required>
+        </div>
+
+        <div class="botoes">
+          <button type="submit" class="btn login">Login</button>
+        </div>
+
+      </form>
+
+    </section>
+
+  </main>
+
+  <script>
+    const form = document.getElementById("loginForm");
+
+    form.addEventListener("submit", function(event) {
+      event.preventDefault();
+
+      const usuario = document.getElementById("usuario").value;
+      const senha = document.getElementById("senha").value;
+
+      if (usuario === "admin" && senha === "123") {
+
+        window.location.href = "main.html";
+
+      } else {
+
+        alert("Usuário ou senha incorretos!");
+
+      }
+    });
+  </script>
+
+</body>
+</html>

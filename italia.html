@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapa Politico</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Mapa do Itália</h1>
+
+    <img src="img/mapa-italia.svg" alt="Mapa da Italia" usemap="#italia">
+
+    <map name="italia">
+        <area shape="poly"
+        coords="286,255,285,260,280,263,282,264,278,268,281,274,282,278,287,278,282,281,278,281,277,285,274,287,272,289,272,293,274,294,272,307,271,311,274,318,276,322,286,322,291,332,298,334,297,336,303,340,307,339,308,335,311,336,316,331,319,331,322,328,321,325,334,323,337,319,337,315,340,313,340,307,335,309,328,304,326,306,325,303,321,299,321,291,319,289,320,285,319,282,314,266,308,268,301,261,293,261,293,259,296,256,290,256,288,256"
+        href="#"
+        alt="Umbria"
+        id="abrirModal">
+
+        <area shape="poly"
+        coords="300,236,290,244,293,248,285,253,288,257,294,256,292,261,299,261,307,268,314,267,314,272,318,284,318,289,322,300,326,307,329,305,336,310,339,309,339,314,336,314,336,317,343,316,344,319,349,318,352,315,352,312,357,312,374,305,369,289,362,270,353,255,348,255,331,242,321,233,315,231,313,233,313,238,309,241,306,236,302,237,301,237"
+        href="#"
+        alt="Marche"
+        id="abrirModal2">
+
+        <area shape="poly"
+        coords="263,312,266,315,265,322,256,328,254,331,256,336,250,338,249,340,257,345,261,350,264,361,269,364,272,364,283,372,287,379,288,384,293,386,303,395,307,403,313,405,319,407,327,412,329,418,332,418,335,416,343,414,356,420,359,416,366,418,372,412,371,406,378,403,377,399,378,396,376,388,370,383,361,380,360,380,355,382,349,378,345,378,345,370,334,364,330,366,328,360,331,357,331,354,343,357,345,352,337,344,336,337,333,335,336,333,337,327,346,327,347,324,342,316,336,315,335,320,330,323,321,326,321,329,315,330,311,336,308,334,306,339,303,340,297,336,297,334,292,333,286,321,275,322,273,318,275,314,271,309"
+        href="#"
+        alt="Lazio"
+        id="abrirModal3">
+   
+        <area shape="poly"
+        coords="374,387,378,394,377,402,380,407,383,407,381,402,385,400,393,402,406,409,409,409,416,407,418,405,422,405,428,401,425,396,426,391,429,391,435,386,434,371,423,363,417,362,410,371,403,382,400,382,399,376,392,373,385,377,384,384,377,386"
+        href="#"
+        alt="Molise"
+        id="abrirModal4">
+    </map>
+
+<dialog id="minhaModal">
+    <h2>Umbria</h2>
+
+    <table border="1" cellpadding="8">
+        <tr>
+            <th>Clima</th>
+            <td>Temperado mediterrâneo, verões quentes e invernos amenos</td>
+        </tr>
+        <tr>
+            <th>População</th>
+            <td>Aproximadamente 850 mil habitantes</td>
+        </tr>
+        <tr>
+            <th>Altitude</th>
+            <td>Média de 300–500 m acima do nível do mar</td>
+        </tr>
+        <tr>
+            <th>Vegetação</th>
+            <td>Florestas, oliveiras, vinhedos e campos agrícolas</td>
+        </tr>
+    </table>
+
+    <p>Região montanhosa localizada no centro da Itália.</p>
+
+    <button class="bt-fechar" id="fecharModal">fechar</button>
+</dialog>
+
+
+<dialog id="minhaModal2">
+    <h2>Marche</h2>
+
+    <table border="1" cellpadding="8">
+        <tr>
+            <th>Clima</th>
+            <td>Mediterrâneo no litoral e mais frio nas montanhas</td>
+        </tr>
+        <tr>
+            <th>População</th>
+            <td>Aproximadamente 1,5 milhão de habitantes</td>
+        </tr>
+        <tr>
+            <th>Altitude</th>
+            <td>Média de 200–700 m</td>
+        </tr>
+        <tr>
+            <th>Vegetação</th>
+            <td>Florestas, áreas agrícolas, vinhedos e oliveiras</td>
+        </tr>
+    </table>
+
+    <p>Região costeira banhada pelo Mar Adriático.</p>
+
+    <button class="bt-fechar2" id="fecharModal2">fechar</button>
+</dialog>
+
+
+<dialog id="minhaModal3">
+    <h2>Lazio</h2>
+
+    <table border="1" cellpadding="8">
+        <tr>
+            <th>Clima</th>
+            <td>Mediterrâneo, verões quentes e secos</td>
+        </tr>
+        <tr>
+            <th>População</th>
+            <td>Aproximadamente 5,7 milhões de habitantes</td>
+        </tr>
+        <tr>
+            <th>Altitude</th>
+            <td>Média de 100–500 m</td>
+        </tr>
+        <tr>
+            <th>Vegetação</th>
+            <td>Vegetação mediterrânea, bosques, oliveiras e áreas agrícolas</td>
+        </tr>
+    </table>
+
+    <p>Região onde está localizada Roma, capital da Itália.</p>
+
+    <button class="bt-fechar3" id="fecharModal3">fechar</button>
+</dialog>
+
+
+<dialog id="minhaModal4">
+    <h2>Molise</h2>
+
+    <table border="1" cellpadding="8">
+        <tr>
+            <th>Clima</th>
+            <td>Temperado mediterrâneo com influência montanhosa</td>
+        </tr>
+        <tr>
+            <th>População</th>
+            <td>Aproximadamente 290 mil habitantes</td>
+        </tr>
+        <tr>
+            <th>Altitude</th>
+            <td>Média de 400–700 m</td>
+        </tr>
+        <tr>
+            <th>Vegetação</th>
+            <td>Florestas, pastagens e campos agrícolas</td>
+        </tr>
+    </table>
+
+    <p>Uma das menores regiões da Itália, localizada ao sul do país.</p>
+
+    <button class="bt-fechar4" id="fecharModal4">fechar</button>
+</dialog>
+
+    <script>
+        const modal = document.getElementById('minhaModal');
+        const abrir = document.getElementById('abrirModal');
+        const fechar = document.getElementById('fecharModal');
+
+        abrir.addEventListener('click', function(event){
+            event.preventDefault();
+            modal.showModal();
+        });
+        fechar.addEventListener('click', function(){
+            modal.close();
+        })
+
+        modal.addEventListener('click', function(event){
+            const clk = modal.getBoundingClientRect();
+            if(
+                event.clientX < clk.left ||
+                event.clientX < clk.right ||
+                event.clientY < clk.top ||
+                event.clientY < clk.bottom
+            ){
+                modal.close()
+            }
+        });
+    </script>
+
+    <script>
+        const modal2 = document.getElementById('minhaModal2');
+        const abrir2 = document.getElementById('abrirModal2');
+        const fechar2 = document.getElementById('fecharModal2');
+
+        abrir2.addEventListener('click', function(event){
+            event.preventDefault();
+            modal2.showModal();
+        });
+        fechar2.addEventListener('click', function(){
+            modal2.close();
+        })
+
+        modal2.addEventListener('click', function(event){
+            const clk = modal2.getBoundingClientRect();
+            if(
+                event.clientX < clk.left ||
+                event.clientX < clk.right ||
+                event.clientY < clk.top ||
+                event.clientY < clk.bottom
+            ){
+                modal2.close()
+            }
+        });
+    </script>
+
+    <script>
+        const modal3 = document.getElementById('minhaModal3');
+        const abrir3 = document.getElementById('abrirModal3');
+        const fechar3 = document.getElementById('fecharModal3');
+
+        abrir3.addEventListener('click', function(event){
+            event.preventDefault();
+            modal3.showModal();
+        });
+        fechar3.addEventListener('click', function(){
+            modal3.close();
+        })
+
+        modal3.addEventListener('click', function(event){
+            const clk = modal3.getBoundingClientRect();
+            if(
+                event.clientX < clk.left ||
+                event.clientX < clk.right ||
+                event.clientY < clk.top ||
+                event.clientY < clk.bottom
+            ){
+                modal3.close()
+            }
+        });
+    </script>
+
+    <script>
+        const modal4 = document.getElementById('minhaModal4');
+        const abrir4 = document.getElementById('abrirModal4');
+        const fechar4 = document.getElementById('fecharModal4');
+
+        abrir4.addEventListener('click', function(event){
+            event.preventDefault();
+            modal4.showModal();
+        });
+        fechar4.addEventListener('click', function(){
+            modal4.close();
+        })
+
+        modal4.addEventListener('click', function(event){
+            const clk = modal4.getBoundingClientRect();
+            if(
+                event.clientX < clk.left ||
+                event.clientX < clk.right ||
+                event.clientY < clk.top ||
+                event.clientY < clk.bottom
+            ){
+                modal4.close()
+            }
+        });
+    </script>
+
+</body>
+</html>

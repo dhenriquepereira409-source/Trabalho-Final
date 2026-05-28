@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapa Climático</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Mapa do Brasil</h1>
+
+    <img src="img/mapa-brasil.svg" alt="Mapa do Brasil" usemap="#brasil">
+
+    <map name="brasil">
+        <area shape="poly"
+        coords="382,392,396,392,401,388,415,387,418,390,427,384,427,376,423,374,429,366,430,363,425,360,429,350,435,349,435,335,440,334,440,330,446,334,449,334,448,338,454,338,455,335,472,325,479,324,483,326,483,331,488,333,491,331,496,331,498,335,510,341,514,340,520,346,523,351,527,350,537,354,542,358,536,367,536,370,530,370,529,378,535,384,535,388,529,386,521,391,522,399,522,409,514,422,507,424,506,432,497,446,486,451,476,450,448,458,445,462,438,462,433,452,436,438,429,436,427,430,424,415,403,416,400,419,397,419,394,414,377,410,371,413,369,410,369,404,381,393,395,392"
+        href="#"
+        alt="Estado de Minas Gerais"
+        id="abrirModal">
+
+        <area shape="poly"
+        coords="340,452,351,444,356,435,356,432,361,426,361,423,367,417,371,417,371,412,382,412,396,414,397,419,402,419,404,416,423,415,426,419,426,423,428,425,427,432,430,437,435,437,437,440,434,454,436,455,438,461,447,462,447,458,462,455,465,457,469,458,470,460,460,463,460,469,449,477,439,478,412,495,411,499,409,495,404,495,403,489,394,489,393,482,389,477,389,466,384,460,372,460,364,456,358,457,354,454,348,455,340,454,340,453"
+        href="#"
+        alt="Estado de São Paulo"
+        id="abrirModal2">
+
+        <area shape="poly"
+        coords="506,432,498,444,498,447,486,451,476,450,461,455,464,458,469,458,470,461,459,464,459,467,460,468,465,465,470,466,473,465,478,466,501,466,502,465,502,459,508,455,517,452,519,440,512,439,509,436,506,432"
+        href="#"
+        alt="Estado de Rio de Janeiro"
+        id="abrirModal3">
+   
+        <area shape="poly"
+        coords="508,423,507,433,512,439,519,439,540,413,542,393,530,386,526,387,521,391,522,394,522,400,519,401,522,410,518,414,514,422,508,423"
+        href="#"
+        alt="Estado de Espirito Santo"
+        id="abrirModal4">
+    </map>
+
+<dialog id="minhaModal">
+    <h2>Estado de Minas Gerais</h2>
+
+    <table border="1" cellpadding="8">
+        <tr>
+            <th>Clima</th>
+            <td>Tropical</td>
+        </tr>
+        <tr>
+            <th>População</th>
+            <td>aprox. 21 milhões</td>
+        </tr>
+        <tr>
+            <th>Altitude</th>
+            <td>500m a 1200m</td>
+        </tr>
+        <tr>
+            <th>Vegetação</th>
+            <td>Cerrado e Mata Atlântica</td>
+        </tr>
+    </table>
+
+    <p> </p>
+
+    <button class="bt-fechar" id="fecharModal">fechar</button>
+</dialog>
+
+<dialog id="minhaModal2">
+    <h2>Estado de São Paulo</h2>
+
+    <table border="1" cellpadding="8">
+        <tr>
+            <th>Clima</th>
+            <td>Tropical e Subtropical</td>
+        </tr>
+        <tr>
+            <th>População</th>
+            <td>aprox. 46 milhões</td>
+        </tr>
+        <tr>
+            <th>Altitude</th>
+            <td>média de 700m</td>
+        </tr>
+        <tr>
+            <th>Vegetação</th>
+            <td>Mata Atlântica e Cerrado</td>
+        </tr>
+    </table>
+
+    <p> </p>
+
+    <button class="bt-fechar2" id="fecharModal2">fechar</button>
+</dialog>
+
+<dialog id="minhaModal3">
+    <h2>Estado do Rio de Janeiro</h2>
+
+    <table border="1" cellpadding="8">
+        <tr>
+            <th>Clima</th>
+            <td>Tropical Atlântico</td>
+        </tr>
+        <tr>
+            <th>População</th>
+            <td>aprox. 17 milhões</td>
+        </tr>
+        <tr>
+            <th>Altitude</th>
+            <td>nível do mar até 2700m</td>
+        </tr>
+        <tr>
+            <th>Vegetação</th>
+            <td>Mata Atlântica</td>
+        </tr>
+    </table>
+
+    <p> </p>
+
+    <button class="bt-fechar3" id="fecharModal3">fechar</button>
+</dialog>
+
+<dialog id="minhaModal4">
+    <h2>Estado do Espírito Santo</h2>
+
+    <table border="1" cellpadding="8">
+        <tr>
+            <th>Clima</th>
+            <td>Tropical Úmido</td>
+        </tr>
+        <tr>
+            <th>População</th>
+            <td>aprox. 4 milhões</td>
+        </tr>
+        <tr>
+            <th>Altitude</th>
+            <td>nível do mar até 2800m</td>
+        </tr>
+        <tr>
+            <th>Vegetação</th>
+            <td>Mata Atlântica</td>
+        </tr>
+    </table>
+
+    <p> </p>
+
+    <button class="bt-fechar4" id="fecharModal4">fechar</button>
+</dialog>
+
+    <script>
+        const modal = document.getElementById('minhaModal');
+        const abrir = document.getElementById('abrirModal');
+        const fechar = document.getElementById('fecharModal');
+
+        abrir.addEventListener('click', function(event){
+            event.preventDefault();
+            modal.showModal();
+        });
+        fechar.addEventListener('click', function(){
+            modal.close();
+        })
+
+        modal.addEventListener('click', function(event){
+            const clk = modal.getBoundingClientRect();
+            if(
+                event.clientX < clk.left ||
+                event.clientX < clk.right ||
+                event.clientY < clk.top ||
+                event.clientY < clk.bottom
+            ){
+                modal.close()
+            }
+        });
+    </script>
+
+    <script>
+        const modal2 = document.getElementById('minhaModal2');
+        const abrir2 = document.getElementById('abrirModal2');
+        const fechar2 = document.getElementById('fecharModal2');
+
+        abrir2.addEventListener('click', function(event){
+            event.preventDefault();
+            modal2.showModal();
+        });
+        fechar2.addEventListener('click', function(){
+            modal2.close();
+        })
+
+        modal2.addEventListener('click', function(event){
+            const clk = modal2.getBoundingClientRect();
+            if(
+                event.clientX < clk.left ||
+                event.clientX < clk.right ||
+                event.clientY < clk.top ||
+                event.clientY < clk.bottom
+            ){
+                modal2.close()
+            }
+        });
+    </script>
+
+    <script>
+        const modal3 = document.getElementById('minhaModal3');
+        const abrir3 = document.getElementById('abrirModal3');
+        const fechar3 = document.getElementById('fecharModal3');
+
+        abrir3.addEventListener('click', function(event){
+            event.preventDefault();
+            modal3.showModal();
+        });
+        fechar3.addEventListener('click', function(){
+            modal3.close();
+        })
+
+        modal3.addEventListener('click', function(event){
+            const clk = modal3.getBoundingClientRect();
+            if(
+                event.clientX < clk.left ||
+                event.clientX < clk.right ||
+                event.clientY < clk.top ||
+                event.clientY < clk.bottom
+            ){
+                modal3.close()
+            }
+        });
+    </script>
+
+    <script>
+        const modal4 = document.getElementById('minhaModal4');
+        const abrir4 = document.getElementById('abrirModal4');
+        const fechar4 = document.getElementById('fecharModal4');
+
+        abrir4.addEventListener('click', function(event){
+            event.preventDefault();
+            modal4.showModal();
+        });
+        fechar4.addEventListener('click', function(){
+            modal4.close();
+        })
+
+        modal4.addEventListener('click', function(event){
+            const clk = modal4.getBoundingClientRect();
+            if(
+                event.clientX < clk.left ||
+                event.clientX < clk.right ||
+                event.clientY < clk.top ||
+                event.clientY < clk.bottom
+            ){
+                modal4.close()
+            }
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,205 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: #dcefeb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+}
+
+/* LADO ESQUERDO */
+
+.lado-esquerdo {
+  width: 48%;
+  background: #d8aa7f;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icone-area {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icone-login {
+  width: 1000px;
+  max-width: 80%;
+  height: auto;
+  display: block;
+}
+
+/* LADO DIREITO */
+
+.lado-direito {
+  width: 52%;
+  background: linear-gradient(135deg, #df8702, #ba4a00);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0 14px 14px 0;
+}
+
+.login-box {
+  width: 78%;
+  max-width: 620px;
+}
+
+.login-box h1 {
+  color: #ffffff;
+  font-size: 56px;
+  font-weight: 800;
+  margin-bottom: 55px;
+  text-align: left;
+}
+
+.campo {
+  width: 100%;
+  height: 68px;
+  background: #d9eee8;
+  border: 4px solid rgba(255, 255, 255, 0.55);
+  border-radius: 40px;
+  margin-bottom: 30px;
+  display: flex;
+  align-items: center;
+  padding: 0 28px;
+}
+
+.campo i {
+  color: #7a9295;
+  font-size: 22px;
+  margin-right: 22px;
+}
+
+.campo input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 20px;
+  font-weight: 700;
+  color: #475b5f;
+}
+
+.campo input::placeholder {
+  color: #7a9295;
+}
+
+.botoes {
+  display: flex;
+  gap: 28px;
+  margin-top: 28px;
+  align-items: center;
+}
+
+.btn {
+  height: 60px;
+  border-radius: 35px;
+  font-size: 21px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.cadastrar {
+  width: 230px;
+  background: #ff9900;
+  color: #3f2e24;
+  border: none;
+}
+
+.login {
+  width: 180px;
+  background: transparent;
+  color: #ffffff;
+  border: 2px solid rgb(255, 255, 255);
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  filter: brightness(1.08);
+}
+
+.btn:active {
+  transform: translateY(2px);
+  box-shadow: none;
+}
+
+/* RESPONSIVO */
+
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .lado-esquerdo,
+  .lado-direito {
+    width: 100%;
+  }
+
+  .lado-esquerdo {
+    min-height: 40vh;
+  }
+
+  .lado-direito {
+    min-height: 60vh;
+    border-radius: 0;
+    padding: 40px 20px;
+  }
+
+  .icone-login {
+    width: 260px;
+    max-width: 75%;
+  }
+
+  .login-box {
+    width: 100%;
+  }
+
+  .login-box h1 {
+    font-size: 42px;
+    text-align: center;
+    margin-bottom: 35px;
+  }
+
+  .campo {
+    height: 58px;
+  }
+
+  .botoes {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 500px) {
+  .login-box h1 {
+    font-size: 36px;
+  }
+
+  .campo input {
+    font-size: 17px;
+  }
+
+  .btn {
+    width: 100%;
+  }
+
+  .cadastrar,
+  .login {
+    width: 100%;
+  }
+}
